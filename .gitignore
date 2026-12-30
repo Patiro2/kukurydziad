@@ -1,0 +1,8 @@
+zasoby/modele/
+zasoby/tekstury/
+robocze/
+*.png
+
+# notatki robocze i spoilery, tylko na dysku
+POPRAWKI.md
+SPOILERY.md
